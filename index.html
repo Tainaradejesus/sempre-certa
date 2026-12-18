@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sempre Certa</title>
+<style>
+  body { background: black; color: white; font-family: sans-serif; text-align: center; padding: 20px; }
+  h1 { color: pink; }
+  button { padding: 16px 32px; font-size: 22px; border-radius: 12px; border: none; margin: 12px; }
+  #sim { background: pink; color: black; font-weight: bold; }
+  #nao { background: #222; color: white; position: absolute; }
+  #resposta { font-size: 32px; font-weight: bold; color: pink; min-height: 50px; }
+</style>
+</head>
+<body>
+<h1>🖤 Eu sempre estou certa né?</h1>
+<button id="sim" onclick="responder()">Sim 💗</button>
+<button id="nao">Não</button>
+<p id="resposta"></p>
+<script>
+let nao = document.getElementById('nao');
+function fugir() {
+  nao.style.left = Math.random() * 70 + 'vw';
+  nao.style.top = Math.random() * 70 + 'vh';
+}
+nao.addEventListener('touchstart', fugir);
+nao.addEventListener('mouseover', fugir);
+nao.addEventListener('click', fugir);
+function responder() {
+  document.getElementById('resposta').textContent = 'Eu sabia 😌💗';
+}
+</script>
+</body>
+</html>
